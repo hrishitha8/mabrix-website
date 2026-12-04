@@ -51,7 +51,7 @@ if (contactForm && formStatus) {
     const projectDetails = document.getElementById("message").value.trim();
 
     // WhatsApp number must contain country code, without +, spaces or dashes.
-    const whatsappNumber = "+91 81850 61517";
+    const whatsappNumber = "+918185061517";
 
     const whatsappMessage =
       "Hello MABRIX! I would like to discuss a project.\n\n" +
